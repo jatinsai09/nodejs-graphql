@@ -15,29 +15,3 @@ This repository contains step-by-step GraphQL implementations using Node.js.
 - Models and relations
 
 The goal of this repo is learning, practice, and reference for building GraphQL APIs with Node.js.
-
----
-
-## 📂 Repository Structure
-
-nodejs-graphql/
-│
-├── 1.basics/
-│ ├── src/
-│ │ ├── data/
-│ │ ├── graphql/
-│ │ └── server.js
-│ ├── package.json
-│ └── package-lock.json
-│
-├── 2.mongoose-integration/
-│ ├── src/
-│ │ ├── data/
-│ │ ├── database/
-│ │ ├── graphql/
-│ │ └── models/
-│ ├── package.json
-│ └── package-lock.json
-│
-├── .gitignore
-└── README.md
